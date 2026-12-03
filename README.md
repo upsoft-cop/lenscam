@@ -18,20 +18,17 @@ Get `LensCam-PC-win64-<version>.zip` from [Releases](../../releases/latest), unz
 
 1. Connect the phone with a USB cable and tap **Allow** on the USB debugging prompt.
 2. Open LensCam on the phone and tap the round button.
-3. Double-click `LensCam.exe`. In your video-call app, choose the camera **OBS Virtual Camera**.
+3. Double-click `LensCam.exe` and follow the text in its window. In your video-call app, choose the camera **OBS Virtual Camera**.
 
-## Commands
+## The LensCam window
 
-Type in the LensCam window, then press Enter:
-
-| Command | Action |
-|---|---|
-| `ls` | list lenses |
-| `l <n>` | switch to lens number n |
-| `la` | list all cameras |
-| `z <x>` | zoom, e.g. `z 2.5` |
-
-Options: `--rotate 90`, `--mirror`, `--serial <id>` (when several phones are connected), `--help`.
+- The preview shows what the webcam sends. Untick **Preview** to save CPU.
+- Lens buttons (**A**, **.4×**, **1×**, **2.5×**…) switch the phone's lens. **All lenses…** lists every camera the phone has.
+- Drag the **Zoom** slider, or scroll the mouse wheel over the preview, to zoom.
+- With several phones connected, pick one in the **Phone** box at the top right.
+- Rotate and flip are set on the phone.
+- The window follows the Windows language (English or Vietnamese); `LensCam.exe --lang en|vi` picks one.
+- Log file: `%LOCALAPPDATA%\LensCam\lenscam.log`.
 
 ## Privacy
 
