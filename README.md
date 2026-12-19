@@ -2,7 +2,11 @@
 
 LensCam turns your Android phone into a webcam for Windows, over USB or Wi-Fi. Pick the exact lens on your phone (ultra-wide, main or telephoto) and use it in Zoom, Google Meet, Microsoft Teams, OBS and other apps.
 
-This repository hosts the Windows receiver. The phone app is on Google Play: **LensCam: USB Webcam for PC**.
+This repository hosts the Windows receiver. The phone app is on Google Play: **[LensCam: USB Webcam for PC](https://play.google.com/store/apps/details?id=com.sdt.lenscam)**.
+
+[<img alt="Get it on Google Play" height="64" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png">](https://play.google.com/store/apps/details?id=com.sdt.lenscam)
+
+More about LensCam: https://timeleft.pro/lenscam/
 
 ## Download
 
@@ -12,7 +16,7 @@ Get `LensCam-PC-win64-<version>.zip` from [Releases](../../releases/latest), unz
 
 1. Install [OBS Studio](https://obsproject.com). Open it once, click **Start Virtual Camera**, then **Stop Virtual Camera**, and close OBS. LensCam uses this virtual camera driver.
 2. On the phone, turn on **Developer options** and **USB debugging**.
-3. Install LensCam from Google Play.
+3. Install [LensCam from Google Play](https://play.google.com/store/apps/details?id=com.sdt.lenscam).
 
 ## Every time
 
